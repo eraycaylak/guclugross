@@ -1,12 +1,12 @@
 {
-  "name": "Güçlü Gross Toptan Market",
+  "name": "Güçlü Gross Market",
   "short_name": "Güçlü Gross",
-  "description": "Yozgat’ımızın öz sermayesi. Toptan fiyatına perakende satış — Yozgat, Sorgun, Yerköy.",
+  "description": "Yozgat’ımızın öz sermayesi. Çok al, az öde — Yozgat, Sorgun, Yerköy.",
   "lang": "tr",
   "start_url": "/guclugross/",
   "scope": "/guclugross/",
   "display": "standalone",
-  "background_color": "#0b0b0a",
+  "background_color": "#ffcc00",
   "theme_color": "#0b0b0a",
   "icons": [
     {
